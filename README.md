@@ -1,1 +1,2 @@
 # Los-colores-de-la-naturaleza
+En la naturaleza no es difícil encontrar cómo se basan en tonos que están próximos en la escala cromática (recordemos los colores del otoño). Otras veces, en cam caracterizada por la presencia de dos colores saturados complementarios entre sí. Las fotografías de flores, al margen de su valor didáctico o documental y sin olvidar la búsqueda estética y de composición que puede haber inspirado al autor, causan un fuerte impacto visual por su fuerte cromatismo.
